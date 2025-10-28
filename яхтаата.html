@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YachtDream</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:sans-serif; background:#fff; color:#333;}
+header {display:flex; justify-content:space-between; align-items:center; padding:20px 40px; background:#fff; box-shadow:0 2px 4px rgba(0,0,0,0.1); position:sticky; top:0; z-index:10;}
+header .logo {font-size:1.5em; font-weight:bold; color:#333;}
+nav ul {list-style:none; display:flex; gap:30px;}
+nav ul li a {text-decoration:none; color:#333; transition:0.3s;}
+nav ul li a:hover {color:#FF8C00;}
+.hero {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; padding:80px 20px; gap:40px;}
+.hero img {max-width:100%; border-radius:12px; box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+.hero-text {max-width:500px;}
+.hero-text h1 {font-size:2.8em; margin-bottom:20px;}
+.hero-text p {color:#555; margin-bottom:30px;}
+.hero-text .btn {padding:12px 30px; border-radius:25px; cursor:pointer; border:none; font-size:1em; margin-right:15px;}
+.btn-primary {background:#FF8C00; color:#fff;}
+.btn-primary:hover {background:#e67600;}
+.btn-secondary {border:2px solid #FF8C00; color:#FF8C00; background:none;}
+.btn-secondary:hover {background:#FF8C00; color:#fff;}
+section {padding:60px 20px;}
+section h2 {text-align:center; font-size:2.2em; margin-bottom:40px;}
+.gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px;}
+.gallery img {width:100%; border-radius:12px; transition: transform 0.3s;}
+.gallery img:hover {transform:scale(1.05);}
+form label {font-weight:bold;}
+form input, form textarea {width:100%; padding:10px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px;}
+form button {background:#FF8C00; color:#fff; padding:12px 25px; border:none; border-radius:25px; cursor:pointer;}
+form button:hover {background:#e67600;}
+footer {padding:40px 20px; text-align:center; background:#fff; color:#777;}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">YachtDream</div>
+<nav>
+<ul>
+<li><a href="#home">Главная</a></li>
+<li><a href="#fleet">Флот</a></li>
+<li><a href="#about-contact">О нас и контакты</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-text">
+<h1>Добро пожаловать на YachtDream</h1>
+<p>Лучшие яхты для роскошного отдыха и приключений на воде.</p>
+<button class="btn btn-primary">Забронировать</button>
+<button class="btn btn-secondary">Узнать больше</button>
+</div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRHvJ0umCNxz-xdulF1LaboH_VT-tddJ-OlA&s">
+</section>
+
+<section id="fleet">
+<h2>Наш флот</h2>
+<div class="gallery">
+<img src="https://www.svoiludi.ru/images/tb/116/exclusive-yachts-17398736529502_w687h357.jpg">
+<img src="https://peterburgskaya-riviera.ru/wp-content/uploads/2025/03/2b3a7043-1200x800.jpg">
+<img src="https://морпорт-сочи.рф/wp-content/uploads/2023/03/motonaya-yahta-uno-20.jpeg">
+<img src="https://www.boatinthebay.ru/wp-content/uploads/2017/03/Princess-S65-960x540-960x540.jpg">
+</div>
+</section>
+
+<section id="about-contact">
+<h2>О нас и контакты</h2>
+<p style="max-width:800px; margin:0 auto; text-align:center;">
+Мы предоставляем только лучшие яхты и индивидуальный сервис, чтобы ваш отдых был незабываемым. Профессиональная команда и современный флот ждут вас!
+</p>
+
+<div style="max-width:600px; margin:40px auto; text-align:left;">
+<form action="mailto:info@yachtdream.ru" method="post" enctype="text/plain">
+  <label for="name">Имя:</label><br>
+  <input type="text" id="name" name="name" required><br>
+  
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email" required><br>
+  
+  <label for="message">Сообщение:</label><br>
+  <textarea id="message" name="message" required rows="6"></textarea><br>
+  
+  <button type="submit">Отправить</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2025 YachtDream. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
